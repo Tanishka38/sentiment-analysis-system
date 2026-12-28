@@ -2,6 +2,9 @@
 
 A Streamlit app that classifies English customer reviews as Positive, Negative or Neutral.
 
+## Demo Video
+[▶ Watch the demo](demo/demo.mp4)
+
 ## Features
 - Single review prediction with class probabilities
 - Bulk CSV analysis with summary cards and pie chart
