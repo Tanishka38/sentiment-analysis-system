@@ -28,6 +28,16 @@ with st.sidebar:
 st.title("💬 Customer Review Sentiment Analyzer")
 st.write("Enter a product review in English.")
 
+with st.expander("📊 Confusion matrix (test set)"):
+    matrix_chart = px.imshow(
+        metrics["matrix"],
+        x=metrics["labels"],
+        y=metrics["labels"],
+        text_auto="d",
+        color_continuous_scale="Blues",
+        labels={"x": "Predicted", "y": "Actual", "color": "Reviews"},
+    )
+    st.plotly_chart(matrix_chart)
 tab1, tab2 = st.tabs(["✍️ Single review", "📂 CSV upload"])
 
 with tab1:
