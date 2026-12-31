@@ -7,7 +7,8 @@ A Streamlit app that classifies English customer reviews as Positive, Negative o
 
 https://github.com/user-attachments/assets/19d9a153-25ef-4994-b0f5-a824a1fdad0a
 
-
+## Live Demo
+[🚀 Try the app](https://sentiment-analysis-system-xcfj2rpxx774n3varsbeyz.streamlit.app/)
 
 ## Features
 - Single review prediction with class probabilities
